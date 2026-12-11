@@ -12,7 +12,7 @@ source:
   sha256: 72271a4d1af70f617db5f89a4b37a8ef3fc5a9f82a15ca7eedc8f547bc3a209b
 
 build:
-  number: 1
+  number: 2
 
 requirements:
   build:
@@ -29,6 +29,7 @@ requirements:
     - sofa-python3 ${{ major_minor }}.*
     - python
     - pybind11
+    - pybind11-abi
   run:
     - python
   run_exports:
