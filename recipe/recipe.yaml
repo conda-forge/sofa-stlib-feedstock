@@ -1,6 +1,6 @@
 context:
   name: sofa-stlib
-  version: "25.12.00"
+  version: "26.06.00"
   major_minor: ${{ (version | split('.'))[:2] | join('.') }}
 
 package:
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/SofaDefrost/STLIB/archive/refs/tags/release-v${{ major_minor }}.tar.gz
-  sha256: 72271a4d1af70f617db5f89a4b37a8ef3fc5a9f82a15ca7eedc8f547bc3a209b
+  sha256: 1a2167175480cbfe105056010a13430b96880a24d934c68303978ddaccccaa94
 
 build:
-  number: 4
+  number: 0
 
 requirements:
   build:
